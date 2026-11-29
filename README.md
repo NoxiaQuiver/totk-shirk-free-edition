@@ -1,14 +1,19 @@
 # ToTK Shirk-Free Edition
 
-A community mod for Muslim and Christian Zelda fans concerned about polytheistic references and simulated worship in The Legend of Zelda: Tears of the Kingdom. The project aims to neutralise religious terminology and selected dialogue whilst preserving gameplay and progression.
+A community mod for Muslim Zelda fans concerned about polytheistic references and simulated worship in *The Legend of Zelda: Tears of the Kingdom*.
 
-## v0.3.0 beta | Ready-to-install packages
+The project aims to neutralise religious terminology, interaction prompts and selected dialogue whilst preserving the original gameplay, artistic direction and progression.
 
-**Game version:** 1.4.3  
-**Platform:** Nintendo Switch with Atmosphère LayeredFS  
-**Availability:** 15 regional language variants; select just one.
+**This is primarily a text-based localisation mod, not a visual asset or gameplay overhaul.** It modifies the game's language archives without replacing character models, textures, animations, environments or gameplay mechanics.
 
-No Python, Zstandard installation, RomFS extraction or build commands are required for these prebuilt test packages.
+## v0.3.0 Beta | Ready-to-install packages
+
+- **Game version:** 1.4.3
+- **Platform:** Nintendo Switch with Atmosphère LayeredFS
+- **Mod type:** Text modification and localisation
+- **Availability:** 15 regional language variants
+
+No Python, Zstandard installation, RomFS extraction or build commands are required for these prebuilt packages.
 
 ## Choose your language
 
@@ -30,32 +35,106 @@ No Python, Zstandard installation, RomFS extraction or build commands are requir
 | Simplified Chinese | `CNzh` | [Chinese-Simplified.zip](packages/Chinese-Simplified.zip?raw=true) | Pending |
 | Traditional Chinese | `TWzh` | [Chinese-Traditional.zip](packages/Chinese-Traditional.zip?raw=true) | Pending |
 
-## Install
+## Installation
 
-1. Ensure the installed game is version **1.4.3** and fully close it.
-2. Download the ZIP for the language your game uses. Extract it on your PC.
-3. Back up existing ToTK mods. Remove the previous edition's language overrides and resource table before installing a new package; do not remove unrelated mods or Atmosphère itself.
-4. Copy the extracted `atmosphere` folder to the root of your Switch microSD card. Merge folders if prompted.
-5. Safely eject the card, reboot into Atmosphère and launch the game.
+1. Ensure your Nintendo Switch is running Atmosphère custom firmware.
+2. Ensure the installed game is version **1.4.3** and fully close it.
+3. Download the ZIP corresponding to your game's language and extract it on your PC.
+4. Back up existing ToTK modifications. Remove any previous version of this mod's language overrides and resource table without removing unrelated mods.
+5. Copy the extracted `atmosphere` folder to the root of your Switch's microSD card. Merge folders if prompted.
+6. Safely eject the card, reboot into Atmosphère and launch the game.
 
-Each package contains its matching language archive and Resource Size Table (RESTBL). Do not install multiple languages together or overwrite a resource table required by another mod without a compatible merge.
+Each package contains its corresponding language archive and Resource Size Table (RESTBL).
 
-## What changes
+**Install only one language package at a time.** Do not overwrite a resource table required by another mod without a compatible merge.
 
-- The Pray interaction prompt becomes Inspect (or its localised equivalent).
-- Religious terms, map labels, item descriptions and selected dialogue are neutralised.
-- Resource allocations are adjusted to accommodate the modified language archive.
+## What changes?
+
+The modification focuses on recontextualising religious terminology and selected interactions through text.
+
+Examples from the English edition:
+
+| Original | Modified |
+|---|---|
+| Pray | Inspect |
+| Goddess Statue | Ancient Terminal |
+| Shrine | Trial Chamber |
+| Light of Blessing | Light Crystal |
+| Mother Goddess Statue | Central Terminal |
+| Horned Statue | Essence Terminal |
+| Bargainer Statue | Exchange Terminal |
+| Rauru's Blessing | Rauru's Reward |
+| Temple of Time | Hall of Time |
+
+Additional changes include selected NPC dialogue, quest objectives, inventory descriptions, map annotations and tutorial messages.
+
+## Technical scope
+
+| Component | Modified |
+|---|---|
+| Interaction prompts | Yes |
+| Religious terminology | Yes |
+| Selected NPC dialogue | Yes |
+| Quest objectives | Yes, selected entries |
+| Item descriptions | Yes, selected entries |
+| Map annotations | Yes, selected entries |
+| Resource Size Table | Yes, for memory allocation |
+| Character models | No |
+| Environmental models | No |
+| Textures | No |
+| Animations | No |
+| Music and spoken audio | No |
+| Combat mechanics | No |
+| Underlying gameplay logic | No |
+
+The mod operates through Atmosphère's LayeredFS mechanism, which loads replacement language files without rebuilding or permanently modifying the original game installation.
 
 ## Status and limitations
 
-American English retains the hardware-tested v0.2.1 hotfix. Other regional variants have passed offline checks but still need physical Switch testing. The non-English variants are first-pass localisations and need native-speaker review. Full dialogue parity, complete gameplay regression and removal of all religiously problematic material have not been established. Visuals, animations, spoken dialogue and underlying gameplay are unchanged. The project name expresses its objective, not a guarantee of religious permissibility.
+American English retains the hardware-tested v0.2.1 hotfix. All other regional variants have passed offline checks but still require physical Nintendo Switch testing.
 
-If the game crashes, close it and remove only this mod's two override files, or restore your backed-up mod files. Never delete the entire Atmosphère directory.
+The non-English variants are first-pass localisations and require native-speaker review.
+
+As this is primarily a text-based modification, original religious imagery, statues, animations, spoken dialogue and underlying interactions remain present.
+
+Full dialogue parity, complete gameplay regression testing and removal of all religiously problematic material have not yet been established.
+
+The project name expresses its development objective, not a guarantee of religious permissibility.
+
+## Troubleshooting
+
+If the game crashes:
+
+- Verify that your game version is 1.4.3.
+- Ensure only one language package is installed.
+- Confirm that the corresponding Resource Size Table is present.
+- Check for conflicts with other modifications.
+
+To uninstall the mod, remove only its two override files or restore your backed-up versions.
+
+**Never delete the entire Atmosphère directory.**
 
 ## Reporting issues
 
-Include the language code, game and Atmosphère versions, exact location or quest, and a screenshot or crash report if possible. Never attach console keys or game dumps.
+Community contributions are welcome, particularly for localisation improvements and hardware testing.
+
+When reporting an issue, include:
+
+- Language code
+- Game version
+- Atmosphère version
+- Mod version
+- Exact location or quest
+- Screenshot or crash report, if available
+
+Never attach console keys or game dumps.
 
 ## Distribution notice
 
-This package collection is prepared for private testing. The prebuilt archives contain original game material. Do not publish or distribute them without appropriate rights or permission. The patch-based release is the recommended public distribution method. This project is not affiliated with Nintendo.
+This package collection is prepared for private testing. The modified language archives contain original game material. Do not publish or distribute them without appropriate rights or permission. Patch-based distribution is the recommended public distribution method.
+
+This is an independent, unofficial fan modification and is not affiliated with or endorsed by Nintendo.
+
+---
+
+**No Shirk in Gaming | Faith First.**
