@@ -1,5 +1,3 @@
-# ToTK Shirk-Free Edition
-
 A community mod for Muslim Zelda fans concerned about polytheistic references and simulated worship in *The Legend of Zelda: Tears of the Kingdom*.
 
 The project aims to neutralise religious terminology, interaction prompts and selected dialogue whilst preserving the original gameplay, artistic direction and progression.
