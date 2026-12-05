@@ -17,7 +17,7 @@ No Python, Zstandard installation, RomFS extraction or build commands are requir
 
 | Language | Region | Package | Hardware testing |
 |---|---|---|---|
-| American English | `USen` | [English-US.zip](packages/English-US.zip?raw=true) | Initial test passed |
+| American English | `USen` | [English-US.zip](packages/English-US.zip?raw=true) | PASSED |
 | British English | `EUen` | [English-UK.zip](packages/English-UK.zip?raw=true) | Pending |
 | European French | `EUfr` | [French-EU.zip](packages/French-EU.zip?raw=true) | Pending |
 | Canadian French | `USfr` | [French-CA.zip](packages/French-CA.zip?raw=true) | Pending |
